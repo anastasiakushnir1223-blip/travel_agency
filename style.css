@@ -79,7 +79,7 @@ nav a{
     background-image: url('imgs/img2.png');
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: center;
+    background-position: center top;
     min-height: 100vh;
 }
 

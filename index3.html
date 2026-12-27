@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Agency</title>
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+        <img src="imgs/img1.png" width="80px" height="80px">
+        <div class="menu-wrap">
+            <button class="menu">☰</button>
+            <nav class="nav">
+                <a href="index2.html">REGISTRATION</a>
+                <a href="index.html">MAIN PAGE</a>
+            </nav>
+        </div>
+    </header>
+<main class="main-cart cart-page" aria-labelledby="cart-title">
+    <div class="cart-top">
+        <h3 id="cart-title">My Cart</h3>
+        <span class="cart-badge"><span class="cart-count">0</span> purchases</span>
+    </div>
+    <div class="list" aria-live="polite"></div>
+    <p class="empty" id="cart-empty">Your cart is empty</p>
+
+    <div class="info">
+        <div class="cart-row">
+            <span>Subtotal / Total:</span>
+            <strong id="total-sum">$0</strong>
+        </div>
+        <div class="cart-row">
+            <span>Items count:</span>
+            <p class="total"><span id="number" class="cart-count">0</span> purchases</p>
+        </div>
+        <button type="button" class="cart-btn-primary" id="checkout-btn" disabled>Proceed to Checkout</button>
+        <a href="index.html" class="cart-btn-secondary">← Continue Shopping</a>
+    </div>
+</main>
+
+<script src="cart.js" defer></script>
+<script src="script.js" defer></script>

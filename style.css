@@ -1,0 +1,573 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #555555;
+    background-color: #ffffff;
+}
+
+header{
+    height: 80px;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #ffffff, #0a1f6b);
+    box-shadow: 0 6px 15px 1px #000000;
+    position: relative;
+    z-index: 2;
+}
+
+header img{
+    width: auto;
+    height: 70px;
+}
+
+
+.menu {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 50px;
+    cursor: pointer;
+    padding: 6px 10px;
+}
+.open{
+    display:flex;
+}
+
+nav{
+    display: none;
+    flex-direction:column;
+    position: absolute;
+    right:0;
+    top:100%;
+    margin-right: -20px;
+    margin-top: 10px;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: #00176a;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 6px;
+    text-align: center;
+}
+.nav{
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+
+}
+
+
+.menu-wrap {
+    position: relative;
+    margin-left: auto;
+}
+
+
+
+.bunner{
+    background-image: url('imgs/img2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.deals{
+    position: relative;
+    margin: -60px auto 0;
+    padding: 25px;
+    width: 90%;
+    background-color: #ffffff;
+    border: 1px solid rgb(135, 126, 126);
+    border-radius: 7px;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.deals::after{
+    content: "←  →";
+    position: absolute;
+    top: 62px;
+    right: 30px;
+    font-size: 14px;
+    color: #8a0f7d;
+}
+
+.deals h3,
+.destinations h3{
+    margin-bottom: 8px;
+    font-size: 32px;
+    color: #8a0f7d;
+}
+
+.deals > p,
+.destinations > p{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+iconify-icon{
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.cards-hot{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px 0 0;
+}
+
+.card-hot{
+    flex: 1;
+    height: 250px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    text-align: left;
+    color: #ffffff;
+    background-color: #8a0f7d;
+    border-radius: 18px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+
+.card-hot .name{
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.card-hot .position{
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.card-hot.a{
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://media.istockphoto.com/id/1802385858/ru/%D1%84%D0%BE%D1%82%D0%BE/%D1%81%D1%84%D0%B8%D0%BD%D0%BA%D1%81-%D1%80%D1%8F%D0%B4%D0%BE%D0%BC-%D1%81-%D0%BF%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0%D0%BC%D0%B8-%D0%B2-%D0%BF%D0%B5%D1%81%D0%BA%D0%B0%D1%85-%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B8-%D0%B3%D0%B8%D0%B7%D0%B0-%D0%B5%D0%B3%D0%B8%D0%BF%D0%B5%D1%82.jpg?s=612x612&w=0&k=20&c=d7K7nH8J-entmF5-hZS3-1cTy-8ZRuz2AlkH7ohQxp4=');
+
+}
+
+.card-hot.b{
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://ak-d.tripcdn.com/images/1mi36424x9bh54ecdE8FE.jpg?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E');
+}
+
+.card-hot.c{
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC2_rlUHYlbEHk_2IKhxRx5IXfKO8tCpsFRwQAYMZ-69HntgvTLLBrb6Rc&s=10');
+}
+
+.card-hot.d{
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://img.magnific.com/premium-photo/atrani-famous-coastline-southern-italy-vertiginous-cliffs-adorned-with-colorful-villages-turquoise-waters-small-town-atrani-amalfi-coast-province-salerno-campania-region-italy_527096-76548.jpg?semt=ais_hybrid&w=740&q=80');
+}
+
+.Discover{
+    width: 100%;
+    margin-top: 8px;
+    padding: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #8a0f7d;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.destinations{
+    margin: 60px auto 0;
+    padding: 25px;
+    width: 90%;
+    text-align: center;
+}
+
+.dests{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: space-between;
+    gap: 16px 0;
+    height: 460px;
+    margin: 30px 0 0;
+}
+
+.dest{
+    width: 23.5%;
+    height: 100%;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    text-align: left;
+    color: #ffffff;
+    border-radius: 18px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.dest .name{
+    font-size: 22px;
+}
+
+.dest .position{
+    font-size: 16px;
+}
+
+
+.dest.turkiye,
+.dest.canada{
+    height: calc(50% - 8px);
+}
+
+.dest.camp{
+    order: 1;
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.444)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_A_mfODG1maKHYymu2WVzli9tqgObW43idLumoKkT0mP-OjFyGgwHI8u5&s=10');
+}
+
+.dest.britain{
+    order: 2;
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.433)), url('https://thumbs.dreamstime.com/b/union-flag-flying-front-clock-tower-big-ben-palace-westminster-london-uk-107244208.jpg');
+}
+
+.dest.france{
+    order: 4;
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.351)), url('https://ak-d.tripcdn.com/images/1mi2c224x9b4pud1s89CA.jpg?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E');
+}
+
+.dest.turkiye{
+    order: 5;
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://ak-d.tripcdn.com/images/1mi6i224x9at9jttf5CA1_Q90.jpg?proc=source/trip');
+}
+
+.dest.canada{
+    order: 6;
+    background-image: linear-gradient(rgba(138, 15, 126, 0.07), rgba(138, 15, 126, 0.59)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ690NkW5LQS_sNChsUDn2PHV2-HgQTtV2kTHYzhRhSdfk1M3b5yQMFnWGz&s=10');
+}
+
+.desc{
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.respons{
+    margin: 60px auto;
+    padding: 22px 26px 28px;
+    width: 90%;
+    text-align: center;
+    color: #ffffff;
+    border-radius: 7px;
+    background-image: url('https://cdn.pixabay.com/photo/2016/09/07/11/37/tropical-1651423_640.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.respons h3{
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.cards-resp{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    margin: 20px 0 0;
+}
+
+.resp{
+    flex: 1;
+    padding: 25px 10px;
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(6px);
+    border-radius: 10px;
+}
+
+.resp .position{
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.resp iconify-icon{
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 30px;
+    border-top: 1px solid #dddddd;
+}
+
+.h-foot{
+    margin-bottom: 14px;
+    font-size: 16px;
+    color: #8a0f7d;
+}
+
+.position2{
+    margin-bottom: 12px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.Register{
+    padding: 6px 24px;
+    color: #444444;
+    background: none;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+footer hr{
+    width: 100%;
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+footer > .h-foot:last-child{
+    width: 100%;
+    margin-bottom: 0;
+    padding-bottom: 20px;
+    text-align: center;
+    font-weight: normal;
+    color: #555555;
+}
+
+.sign{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 10%;
+
+}
+.create{
+    font-size: 40px;
+    color:#0a1f6b;
+    margin-bottom: 25px;
+
+}
+.details{
+    font-size: 20px;
+    margin-top: 10px;
+
+}
+.we{
+    font-size: 12px;
+    color:#828080;
+    margin:8px;
+}
+.check{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    flex-direction: row;
+    margin: 25px;
+    background-color: #cbc9c96e;
+    border-radius: 5px;
+    padding: 0.2px 7px ;
+}
+.get{
+    margin: 8px;
+}
+.submit{
+    font-size: 25px;
+    padding: 8px ;
+    margin-top: 25px;
+    background-color: #1aff79e5;
+    color:rgb(250, 250, 250);
+    border-radius: 5px;
+    border-color: aquamarine;
+}
+.subm{
+    font-size: 14px;
+    color:#828080;
+    margin:8px;
+}
+input::placeholder{
+    color:rgb(255, 32, 77);
+}
+
+
+
+
+.cart-page {
+    margin: 10%;
+    padding: 30px;
+    align-items: center;
+    justify-content: center;
+    background: #fff9f9;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.cart-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.cart-top h3 {
+    margin: 20px;
+    font-size: 26px;
+}
+
+.cart-badge {
+    background: #2b6cb0;
+    color: #ffe5e5;
+    font-size: 13px;
+    padding: 7px 12px;
+    border-radius: 999px;
+}
+
+.cart-page .list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.cart-item img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.cart-item-side input {
+    width: 54px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.cart-page .empty {
+    text-align: center;
+    padding: 24px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    color: #64748b;
+}
+
+.cart-page .info {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cart-btn-primary,
+.cart-btn-secondary {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.cart-btn-primary {
+    background: #2b6cb0;
+    color: #fff;
+    border: none;
+}
+
+.cart-btn-secondary {
+    background: #fff;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+}
+
+.cart-remove,
+.remove {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background-color: #ffffff;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.cart-remove:hover,
+.remove:hover {
+    background-color: #fee2e2;
+    border-color: #fca5a5;
+    color: #b91c1c;
+}
+
+.cart-remove:active,
+.remove:active {
+    transform: scale(0.98);
+}
+
+
+
+
+
+
